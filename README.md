@@ -64,47 +64,46 @@ Outside of class, I'm usually baking (Basque cheesecake is my favorite 🍰), wa
     <td valign="top" width="33%">
       <h3>🥇 <a href="https://github.com/Break-Through-Tech/Microsoft-3A-github-repo-trust-signals">github-repo-trust-signals</a></h3>
       <sub><b>Break Through Tech AI Studio · Team project</b></sub>
-      <p>Estimates how closely a GitHub repository resembles known high-quality projects.</p>
+      <p>Scores how closely a GitHub repository resembles known high-quality projects.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
         <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
         <img src="https://img.shields.io/badge/GitHub_API-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub API"/>
       </p>
       <ul>
-        <li>👩‍💼 Led a team of 6</li>
-        <li>🔌 Hardened the async API client</li>
-        <li>🧪 Evaluated 20 signals</li>
-        <li>📈 0.976 test ROC-AUC (logistic regression)</li>
+        <li>Led a team of 6 to build a model that scores GitHub repository trustworthiness from public metadata</li>
+        <li>Hardened an async GitHub API client with exponential-backoff retries, rate-limit handling, &amp; atomic caching</li>
+        <li>Evaluated 20 repository signals on 106 labeled repos using 5-fold cross-validation repeated 10 times</li>
       </ul>
     </td>
     <td valign="top" width="33%">
       <h3>🏠 <a href="https://github.com/NehaM2025/airbnb-price-category-predictor">airbnb-price-category-predictor</a></h3>
       <sub><b>Binary classification · 28K NYC listings</b></sub>
-      <p>Predicts whether a listing is high-priced (top quartile) or low-priced.</p>
+      <p>Predicts whether a listing is in the top quarter of NYC Airbnb prices.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
         <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
         <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
       </p>
       <ul>
-        <li>🔒 Removed price-derived columns to prevent leakage</li>
-        <li>🧠 Neural net: 82.6% accuracy</li>
-        <li>📊 Always guessing “low” scores 74.2%</li>
+        <li>Designed a binary classification pipeline on 28K NYC Airbnb listings, encoding 1,400+ features</li>
+        <li>Removed price-derived columns to prevent label leakage</li>
+        <li>Built a 64-32 ReLU neural network reaching 82.6% accuracy &amp; 0.887 F1 on held-out data</li>
       </ul>
     </td>
     <td valign="top" width="33%">
       <h3>⚖️ <a href="https://github.com/NehaM2025/balance-beam-mass-force-sensor">balance-beam</a></h3>
       <sub><b>Science Olympiad · 2nd place at state</b></sub>
-      <p>An ESP32 load-cell scale that converts raw ADC counts to grams in real time.</p>
+      <p>A homemade ESP32 scale that shows weight in grams in real time.</p>
       <p>
         <img src="https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white" alt="MicroPython"/>
         <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
         <img src="https://img.shields.io/badge/SPI-4B2E83?style=flat-square" alt="SPI"/>
       </p>
       <ul>
-        <li>🎯 4.7 g median error in calibration trials</li>
-        <li>🔌 Reads a 16-bit AD7715 ADC over SPI</li>
-        <li>🛠️ Button-driven calibration with LED indicators</li>
+        <li>Engineered a load-cell scale measuring up to 1000g, placing 2nd at Science Olympiad state</li>
+        <li>Wrote MicroPython for an ESP32 to read a 16-bit ADC over SPI &amp; convert counts to grams in real time</li>
+        <li>Integrated button-driven calibration with LED indicators showing the measured mass range</li>
       </ul>
     </td>
   </tr>
