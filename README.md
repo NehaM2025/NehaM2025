@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/neha-modi12">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&height=50&lines=Aspiring+Machine+Learning+Engineer+%F0%9F%A4%96;CS+%2B+Statistics+%40+University+of+Washington+%F0%9F%8E%93;Break+Through+Tech+AI+Fellow+%40+Cornell+Tech+%F0%9F%9A%80" alt="Typing animation: Aspiring Machine Learning Engineer, CS and Statistics at the University of Washington, Break Through Tech AI Fellow @ Cornell Tech"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&height=50&lines=Aspiring+Software+Engineer+%F0%9F%92%BB;CS+%2B+Statistics+%40+University+of+Washington+%F0%9F%8E%93;Break+Through+Tech+AI+Fellow+%40+Cornell+Tech+%F0%9F%9A%80" alt="Typing animation: Aspiring Software Engineer, CS and Statistics at the University of Washington, Break Through Tech AI Fellow at Cornell Tech"/>
   </a>
 </p>
 
@@ -19,9 +19,9 @@
 
 ## 👋 About Me
 
-I'm a second-year **Computer Science** and **Statistics: Data Science** student at the **University of Washington**, working toward a career in **machine learning**.
+I'm a second-year **Computer Science** and **Statistics: Data Science** student at the **University of Washington**, working toward a career in **software engineering**.
 
-I came to college with a background in business and relatively little programming background. Since then, I've spent much of my time learning to think about problems in entirely new ways, from proving why an algorithm works to understanding the mathematics behind how models learn. While I've loved exploring the theoretical side of computing, I want to take those ideas beyond the classroom and build things that make a difference in people's lives. That's what draws me to ML: the opportunity to work at the intersection of mathematical ideas and practical problem-solving, while building ML systems that are useful, reliable, and accessible. I'm looking for a Summer 2027 SWE or ML internship.
+I came to college with a background in business and relatively little programming background. Since then, I've spent much of my time learning to think about problems in entirely new ways, from proving why an algorithm works to writing programs that run close to the hardware. I want to take those ideas beyond the classroom and build software that is useful, reliable, and accessible. I've worked on API clients, data pipelines, embedded firmware, and machine learning models. **I'm looking for a Summer 2027 software engineering internship.**
 
 Outside of class, I'm usually baking (Basque cheesecake is my favorite 🍰), watching historical movies, or convincing myself I can finish just one more NYT Connections puzzle. 🧩
 
@@ -30,30 +30,33 @@ Outside of class, I'm usually baking (Basque cheesecake is my favorite 🍰), wa
 | | |
 |---|---|
 | 🏛️ **University of Washington, Seattle** | B.A.S. in Computer Science & Statistics: Data Science · Expected June 2029 · GPA 3.97 |
-| 📚 **Coursework** | Hardware & Software Interfaces · Systems Programming · Data Structures & Parallelism · Introduction to Data Management · Calculus IV & Linear Algebra |
-| 🏆 **Awards** | Dean's List (×4) · John Colleran & Michelle Kastner Colleran Endowed Scholarship (×2) |
+| 📚 **Coursework** | Hardware/Software Interfaces · Systems Programming · Operating Systems · Data Structures & Parallelism · Data Management · Machine Learning · Calculus IV · Linear Algebra |
+| 🏆 **Awards** | Dean's List (×5) · John Colleran & Michelle Kastner Colleran Endowed Scholarship (×2) |
 | 📜 **Certifications** | Cornell University: Machine Learning Foundations (Aug 2026) · Interactive Intelligence: Intro to Neuroscience/AI (Dec 2025) |
 
 ## 💼 Experience
-### 🧠 Break Through Tech AI Fellow · Microsoft
-`April 2026 – Present` · New York, NY
 
-- Led a team of 6 to build a **trust-scoring model** that distinguishes high-quality GitHub repositories from low-engagement ones amid the surge in AI-generated repos
-- Engineered **15 repo-level signals** from the GitHub API in Python and built the stratified train/test split
-- Hardened the async GitHub API client with exponential-backoff retries, rate-limit handling, concurrency caps, and atomic caching for reliable large-batch data collection
-- Trained a logistic regression classifier in scikit-learn (**0.976 test ROC-AUC**), then found that repo age alone (**0.988 AUC**) outperformed the full 15-feature model, flagging a bias risk against newer legitimate repos
+### 🧠 Break Through Tech AI Fellow · Microsoft Challenge Project
+`April 2026 – Present` · Remote
+
+- Led a team of 6 to build a model that scores **GitHub repository trustworthiness** from public metadata
+- Built an **async GitHub API client** with exponential-backoff retries, rate-limit handling, and atomic caching
+- Evaluated 20 repository signals on 106 labeled repos using repeated cross-validation
+- Trained a scikit-learn logistic regression classifier (**0.976 test ROC-AUC**)
+- Co-authored a supplementary research paper, *Trust Signals for GitHub Repositories*
 
 ### 📊 Machine Learning Intern · People Tech Group
 `June 2023 – September 2023` · Redmond, WA
 
-- Developed a recruiting-pipeline analytics tool with Power BI, MLOps workflows, and ML models to surface candidate trends and improve hiring decisions
-- Worked with a multi-disciplinary team across the full software development cycle, strengthening cross-team communication
+- Developed a recruiting-pipeline analytics tool with Power BI, MLOps workflows, and ML models
+- Collaborated with a multidisciplinary team across the full software development cycle
 
 ### 🤖 Team Captain & Business Lead · FIRST Robotics Team #9450, Velocity Raptors
 `February 2023 – June 2025` · Woodinville, WA
 
-- Directed 40+ members and pitched to 30+ industry professionals and state representatives, securing **$40K+** in sponsorships and grants that removed team entry-fee barriers
-- Organized **70+ outreach events** reaching 10,000+ students and wrote 100+ pages of documentation, including a business plan, supporting two World Championship qualifications and an Impact Award win in the team's first two years
+- Directed 40+ members and secured **$40K+** in sponsorships and grants
+- Organized **70+ outreach events** reaching 10,000+ students
+- Contributed to two World Championship qualifications and an Impact Award win in the team's first two years
 
 ## 🚀 Featured Projects
 <table>
@@ -136,12 +139,3 @@ Outside of class, I'm usually baking (Basque cheesecake is my favorite 🍰), wa
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
 
 </div>
-
-## 🌱 What I'm Up To
-
-| | |
-|---|---|
-| 🔭 **Building** | Machine learning projects through Break Through Tech Fall AI Studio |
-| 📚 **Studying** | Systems programming, data structures, and parallelism at UW |
-| 🤝 **Next up** | Contributing to open-source data science tools |
-| 💼 **Seeking** | Machine learning engineering internships |
